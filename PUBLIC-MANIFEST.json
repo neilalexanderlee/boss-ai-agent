@@ -1,0 +1,66 @@
+{
+  "source": "public-kit allowlist",
+  "contains_application_source": false,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "849e53d14c7cd8686e47e4e501bd5ee61c890e564dc9aa605f88a847de4f9ac0",
+      "bytes": 2692
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "4dd492ed78256c30ea0d49a0e0ab70217b9e8bfb27d34229243f5f618654c06c",
+      "bytes": 514
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "87f862527e6bd94212da779c38ba2b27d81756ba727bad9791554da06d1a7419",
+      "bytes": 442
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "a041d187091d4fd2f1adcddbff6616d6a1a73ce07237184334bd1666f4152f9e",
+      "bytes": 386
+    },
+    {
+      "path": "docs/quickstart.md",
+      "sha256": "a85a38240b6c435aefb8c34f79f035c17b47736548f4089ba91d75e2b87fd289",
+      "bytes": 759
+    },
+    {
+      "path": "docs/capabilities.md",
+      "sha256": "e487c33b2966a9315fedb488a2c1729a11466ecc6b297368b568e338b56680b2",
+      "bytes": 909
+    },
+    {
+      "path": "docs/privacy.md",
+      "sha256": "e232c6b7d43bcb29267734ab4fa48e5816c6e4346e0d06cb3636f11122fd601e",
+      "bytes": 666
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "sha256": "402931ca61440f39b9dbef257d9d2362a60acb9dfd47d280bfed4f23ac0913c8",
+      "bytes": 653
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.yml",
+      "sha256": "5720a2e47ed612871783cf95ef5d4ccdc354065a7ba138851b1e6ec1251fa4d8",
+      "bytes": 300
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "sha256": "d6d81427cbfd6fb2c87462698c241fd6c31e47025c137498e50b8a01b228cb95",
+      "bytes": 29
+    },
+    {
+      "path": "assets/desktop-preview.png",
+      "sha256": "a72fc6e74a4e34eae65f53f51b1ce5fbc4d63df1e308cc50460c80d5934f3ffc",
+      "bytes": 198645
+    },
+    {
+      "path": "contact.example.json",
+      "sha256": "af4dd8aabb35b797338fa53839104f71746d439d5784c656edc72904de0e802c",
+      "bytes": 222
+    }
+  ]
+}
