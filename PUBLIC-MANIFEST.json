@@ -4,53 +4,53 @@
   "files": [
     {
       "path": "README.md",
-      "sha256": "849e53d14c7cd8686e47e4e501bd5ee61c890e564dc9aa605f88a847de4f9ac0",
-      "bytes": 2692
+      "sha256": "4fbab2309d6b877b3a28f52b3b383b6bcdc6ad158a5a10ce8108f9a6bba2bf98",
+      "bytes": 2870
     },
     {
       "path": "LICENSE",
-      "sha256": "4dd492ed78256c30ea0d49a0e0ab70217b9e8bfb27d34229243f5f618654c06c",
-      "bytes": 514
+      "sha256": "5dddf7bda30c564be5d3475020aac7809cf0589472e969d9bcafa679daffe32f",
+      "bytes": 509
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "87f862527e6bd94212da779c38ba2b27d81756ba727bad9791554da06d1a7419",
-      "bytes": 442
+      "sha256": "499ead29dd6d7720ddc1c8a71b076632a26fbd608a984c13d1d3d41192dc1494",
+      "bytes": 435
     },
     {
       "path": "SECURITY.md",
-      "sha256": "a041d187091d4fd2f1adcddbff6616d6a1a73ce07237184334bd1666f4152f9e",
-      "bytes": 386
+      "sha256": "813f091f7abaacb39efac61eb07bb904b65bc1a76e761d29d8cc29620942b05b",
+      "bytes": 381
     },
     {
       "path": "docs/quickstart.md",
-      "sha256": "a85a38240b6c435aefb8c34f79f035c17b47736548f4089ba91d75e2b87fd289",
-      "bytes": 759
+      "sha256": "4521b7dd7817ae743c7748dd6e42354cac9f2bd2b6fe3e3a9793279ffc634c78",
+      "bytes": 750
     },
     {
       "path": "docs/capabilities.md",
-      "sha256": "e487c33b2966a9315fedb488a2c1729a11466ecc6b297368b568e338b56680b2",
-      "bytes": 909
+      "sha256": "868ae2ee14183f6408eab8d73b5886479d5e5605e4c178c1f09e528e5d594d32",
+      "bytes": 899
     },
     {
       "path": "docs/privacy.md",
-      "sha256": "e232c6b7d43bcb29267734ab4fa48e5816c6e4346e0d06cb3636f11122fd601e",
-      "bytes": 666
+      "sha256": "775813ba4b659470b612d576586d677ae16e1944e134bfb693cbdd24a4fe5c98",
+      "bytes": 659
     },
     {
       "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
-      "sha256": "402931ca61440f39b9dbef257d9d2362a60acb9dfd47d280bfed4f23ac0913c8",
-      "bytes": 653
+      "sha256": "678fa12c2d453efe54bf76ff3cb8f5b5647bd57d9649d368edf3e89b906f198d",
+      "bytes": 628
     },
     {
       "path": ".github/ISSUE_TEMPLATE/feature_request.yml",
-      "sha256": "5720a2e47ed612871783cf95ef5d4ccdc354065a7ba138851b1e6ec1251fa4d8",
-      "bytes": 300
+      "sha256": "b11a1f90427539b31cdc411909050e258547a8801900691fe7af63152027b340",
+      "bytes": 289
     },
     {
       "path": ".github/ISSUE_TEMPLATE/config.yml",
-      "sha256": "d6d81427cbfd6fb2c87462698c241fd6c31e47025c137498e50b8a01b228cb95",
-      "bytes": 29
+      "sha256": "1f103c6a9dd07cd13a9a6f17ace6b813f47747eb9cb7e00488cb2073caaf91bb",
+      "bytes": 28
     },
     {
       "path": "assets/desktop-preview.png",
@@ -58,9 +58,14 @@
       "bytes": 198645
     },
     {
+      "path": "assets/wechat-contact.jpg",
+      "sha256": "a932e482dab96911adcf0da289f729590203c93a99486a71c0a74f3bc253828c",
+      "bytes": 158247
+    },
+    {
       "path": "contact.example.json",
-      "sha256": "af4dd8aabb35b797338fa53839104f71746d439d5784c656edc72904de0e802c",
-      "bytes": 222
+      "sha256": "ace983ac269db856f8e778f40e36a65f8bf494ba2f753a758444acb4802dc015",
+      "bytes": 260
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "product": "Boss AI Agent",
   "github": "https://github.com/neilalexanderlee/boss-ai-agent",
-  "contact_status": "待配置",
+  "contact_status": "已配置微信联系二维码",
   "wechat_id": "",
-  "contact_qr_path": "",
+  "contact_qr_path": "assets/wechat-contact.jpg",
   "pricing_status": "未开放购买"
 }
