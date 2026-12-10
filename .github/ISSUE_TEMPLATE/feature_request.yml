@@ -1,0 +1,11 @@
+name: 功能建议
+description: 描述希望改善的招聘辅助流程
+title: "[建议] "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: 你想完成的工作与当前困难
+      description: 请勿包含真实候选人信息。
+    validations:
+      required: true
